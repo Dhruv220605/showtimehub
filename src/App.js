@@ -519,10 +519,10 @@ function Navigation() {
   const navigate = useNavigate();
   return (
     <nav className="nav">
-      <a style={{ cursor: "pointer" }} onClick={() => navigate("/")}>Home</a>
-      <a style={{ cursor: "pointer" }} onClick={() => navigate("/movies")}>Movies</a>
-      <a style={{ cursor: "pointer" }} onClick={() => navigate("/events")}>Events</a>
-      <a style={{ cursor: "pointer" }} onClick={() => navigate("/sports")}>Sports</a>
+      <button style={{ cursor: "pointer", background: "none", border: "none", color: "inherit", font: "inherit", padding: 0 }} onClick={() => navigate("/")}>Home</button>
+      <button style={{ cursor: "pointer", background: "none", border: "none", color: "inherit", font: "inherit", padding: 0 }} onClick={() => navigate("/movies")}>Movies</button>
+      <button style={{ cursor: "pointer", background: "none", border: "none", color: "inherit", font: "inherit", padding: 0 }} onClick={() => navigate("/events")}>Events</button>
+      <button style={{ cursor: "pointer", background: "none", border: "none", color: "inherit", font: "inherit", padding: 0 }} onClick={() => navigate("/sports")}>Sports</button>
     </nav>
   );
 }
